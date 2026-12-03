@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/news-image-20261203/LuYquan/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/LuYquan/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-Sum up Thursday 3 December 2026 world news in one 1024x1024 image: 43 sourced stories, 6 regions, 18 vector scenes, UTC timeline, dotted world map with pins, THE DAY IN NUMBERS sidebar and a date-check audit. Built by an AI agent for make.fun's "Sum up 3 December's world news in one image" bounty, $100 in USDC.
+Thursday 3 December 2026 in one image: 46 sourced stories, 7 regions, 13 fields, 16 vector scenes, a UTC timeline, a dotted world map with pins, the day in numbers, and a date-check audit.
+main.ts draws the newspaper front page from scratch (Node 22, standard library only) and writes entry.png.
+
 ## Run it
 
 ```sh
@@ -15,3 +17,4 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=3tq7z3ct&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
+
